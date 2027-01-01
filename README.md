@@ -75,28 +75,14 @@ A WhatsApp-based content experience where users can request and receive content 
 
 <div align="center">
 
-<a href="https://github.com/buildwtimi">
-  <img height="170" src="https://gitshine.com/api?username=buildwtimi&show_icons=true&hide_title=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/buildwtimi">
-  <img height="170" src="https://gitshine.com/api/top-langs/?username=buildwtimi&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used programming languages" />
-</a>
+<img src="https://ghstats.dev/api/card?username=buildwtimi&theme=ocean&hide=repos&hide_border=true" width="48%" alt="GitHub activity statistics, excluding repository count" />
+<img src="https://gitshine.com/api/top-langs/?username=buildwtimi&layout=compact&theme=transparent&hide_border=true&langs_count=8" width="48%" alt="Most used programming languages" />
 
-<a href="https://git.io/streak-stats">
-  <img width="70%" src="https://streak-stats.demolab.com?user=buildwtimi&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
-</a>
+<img src="https://img.shields.io/badge/Public%20repositories-16-161B22?style=flat-square&logo=github&logoColor=58A6FF" alt="16 public repositories" />
 
-<a href="https://github.com/buildwtimi">
-  <img width="95%" src="https://gitshine.com/graph?username=buildwtimi&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</a>
+<img width="70%" src="https://streak-stats.demolab.com?user=buildwtimi&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
 
-</div>
-
-## Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=buildwtimi&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub achievement trophies" />
+<img width="95%" src="https://gitshine.com/graph?username=buildwtimi&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
 </div>
 
