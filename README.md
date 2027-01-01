@@ -92,6 +92,31 @@ A WhatsApp-based content experience where users can request and receive content 
 
 </div>
 
+## Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=buildwtimi&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub achievement trophies" />
+
+</div>
+
+## Contribution showcase
+
+<div align="center">
+
+### 3D contribution calendar
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution calendar" />
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/buildwtimi/buildwtimi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/buildwtimi/buildwtimi/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/buildwtimi/buildwtimi/output/github-snake.svg" width="100%" alt="Animated snake moving across the GitHub contribution grid" />
+</picture>
+
+</div>
 
 ## Connect
 
