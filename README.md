@@ -75,7 +75,6 @@ A WhatsApp-based content experience where users can request and receive content 
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=buildwtimi&theme=ocean&hide=repos&hide_border=true" width="48%" alt="GitHub activity statistics, excluding repository count" />
 <img src="https://gitshine.com/api/top-langs/?username=buildwtimi&layout=compact&theme=transparent&hide_border=true&langs_count=8" width="48%" alt="Most used programming languages" />
 
 <img src="https://img.shields.io/badge/Public%20repositories-16-161B22?style=flat-square&logo=github&logoColor=58A6FF" alt="16 public repositories" />
