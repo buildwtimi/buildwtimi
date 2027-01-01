@@ -1,74 +1,113 @@
-<!-- Profile README for buildwtimi -->
+<!-- TimiTech | GitHub Profile README -->
 
 <div align="center">
 
-# TimiTech
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Peace+%7C+Timileyin;Software+Engineering+Student;Building.+Learning.+Improving.;Welcome+to+my+GitHub+space." alt="Typing introduction" />
 
-### Hi, I'm Peace (Timileyin) 👋
+<p>
+  <a href="https://timitech.cv"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-161B22?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Portfolio" /></a>
+  <a href="https://t.me/timileyin_0"><img src="https://img.shields.io/badge/TELEGRAM-Connect-161B22?style=for-the-badge&logo=telegram&logoColor=58A6FF" alt="Telegram" /></a>
+  <a href="mailto:peacethelegend01@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
+</p>
 
-**Software Engineering student | Web development learner | Builder of digital projects**
-
-I enjoy turning ideas into useful web experiences, exploring how software works, and improving my development skills through building, testing, and iteration.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-timitech.cv-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://timitech.cv)
-[![Telegram](https://img.shields.io/badge/Telegram-Connect-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/timileyin_0)
+<img src="https://komarev.com/ghpvc/?username=buildwtimi&label=PROFILE+VIEWS&color=1f6feb&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-## About me
+## About
 
-- 🎓 Studying **Software Engineering** at Adeleke University.
-- 🌱 Strengthening my foundations in **HTML, CSS, JavaScript, and Python**.
-- ⚛️ Exploring **React** and modern web development.
-- 🧩 Interested in frontend and full-stack development, APIs, and practical software projects.
-- 🤝 Open to learning opportunities, mentorship, collaboration, and meeting other developers.
+I'm **Peace (Timileyin)**, a Software Engineering student interested in building useful digital experiences and understanding the engineering behind them.
 
-I use AI-assisted tools as part of my development workflow, while actively working to deepen my understanding of the code, tools, and concepts behind the projects I build.
+- Currently strengthening my foundations in **HTML, CSS, JavaScript, and Python**.
+- Exploring **React**, APIs, and modern frontend development.
+- Interested in growing towards **full-stack engineering**.
+- Open to collaboration, mentorship, and opportunities to learn with other developers.
 
-## Technologies I'm working with
+I use AI-assisted tools in parts of my workflow, and I'm focused on steadily improving my ability to understand, build, debug, and explain the software I work on.
+
+## Tech stack
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,python,react,vite,tailwind,git,github&theme=dark" alt="Technologies: HTML, CSS, JavaScript, Python, React, Vite, Tailwind CSS, Git and GitHub" />
 
 </div>
 
-## Selected projects
+## Featured work
 
-### 🎬 [MOVIEVERSE](https://movieverse.web.id)
-A movie and TV discovery and streaming web experience. Built with a focus on browsing content and creating a smooth user experience.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 📥 [T.Tech Downloader](https://ttechdl.web.id)
-A web-based media downloading project.
+### [MOVIEVERSE](https://movieverse.web.id)
 
-### 📺 [MOVIEVERSE Call TV](https://wa.me/2348076301795)
+A movie and TV discovery and streaming web experience, focused on content browsing and a smooth user experience.
+
+**[Open project ↗](https://movieverse.web.id)**
+
+</td>
+<td width="50%" valign="top">
+
+### [T.Tech Downloader](https://ttechdl.web.id)
+
+A web-based media downloading project built to make accessing supported content straightforward.
+
+**[Open project ↗](https://ttechdl.web.id)**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [MOVIEVERSE Call TV](https://wa.me/2348076301795)
+
 A WhatsApp-based content experience where users can request and receive content through a dedicated number.
 
-More about my work: **[timitech.cv](https://timitech.cv)**
+**[Explore on WhatsApp ↗](https://wa.me/2348076301795)**
 
-## Let's connect
+</td>
+</tr>
+</table>
 
-I'm always glad to connect with developers, teams, and people who are willing to share knowledge and learn together.
+## GitHub dashboard
 
-- 🌐 Portfolio: https://timitech.cv
-- 💬 Telegram: https://t.me/timileyin_0
-- 📧 Email: peacethelegend01@gmail.com
-- 💻 GitHub: https://github.com/buildwtimi
+<div align="center">
+
+<a href="https://github.com/buildwtimi">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=buildwtimi&show_icons=true&hide_title=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/buildwtimi">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwtimi&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used programming languages" />
+</a>
+
+<a href="https://git.io/streak-stats">
+  <img width="70%" src="https://streak-stats.demolab.com?user=buildwtimi&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
+</a>
+
+<a href="https://github.com/buildwtimi">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=buildwtimi&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</a>
+
+</div>
+
+<sub>Stats and activity visuals are generated by third-party services and may occasionally load slowly or be temporarily unavailable. Language statistics reflect detected repository code, not necessarily proficiency.</sub>
+
+## Connect
+
+<div align="center">
+
+**Have an idea, opportunity, or something worth learning together? Let's connect.**
+
+[Portfolio](https://timitech.cv) · [GitHub](https://github.com/buildwtimi) · [Telegram](https://t.me/timileyin_0) · [Email](mailto:peacethelegend01@gmail.com)
+
+</div>
 
 ---
 
 <div align="center">
 
-*Learning by building. Growing with every project.*
+**TimiTech** · *Building with curiosity. Improving with every commit.*
 
 </div>
